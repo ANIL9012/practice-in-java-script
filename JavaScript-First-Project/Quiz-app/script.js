@@ -17,7 +17,7 @@
 //   SignupBtn.classList.remove("d-none");
 // });
 
-// // Start register coding
+// Start register coding
 
 // const registeredForm = document.querySelector(".signup-form");
 // const allInput = registeredForm.querySelectorAll("input");
@@ -48,7 +48,7 @@
 //   }
 // };
 
-// // Start signing coding
+// Start signing coding
 
 // const signingBtn = document.querySelector(".signing-btn");
 // const brandCode = document.querySelector("#brand-code");
