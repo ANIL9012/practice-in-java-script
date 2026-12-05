@@ -122,7 +122,7 @@
 
 // console.log(car);
 
-// // changing the model property "Tesla Model S"
+// changing the model property "Tesla Model S"
 
 // car.model = "Tesla Model S";
 
@@ -139,7 +139,7 @@
 
 // console.log(movie);
 
-// // adding a new property rating **
+// adding a new property rating **
 
 // movie.rating = "**"
 
@@ -245,7 +245,7 @@
 //         return this.age >= 18;
 //     }
 // }
-// // console.log(person9.name,person9.age);
+// console.log(person9.name,person9.age);
 // console.log(person9.isAdult());
 
 // 18. Create an object `order` with properties `item`, `quantity`, and `price`. Calculate the total cost (quantity * price) and log it.
@@ -287,7 +287,7 @@
 // console.log(person_2);
 // console.log(person_3);
 
-// // object me value ko nested karna ka tarika 
+// object me value ko nested karna ka tarika 
 
 // let user2 = {
 //     firstName: "Anil",
@@ -303,24 +303,24 @@
 //     }
 // }
 
-// // object me value assign arne ka tarika
+// object me value assign arne ka tarika
 
 // user2.pata.moreDetails.weather = "80deg"
 
-// // object me value ko delete karne ka tarika
+// object me value ko delete karne ka tarika
 
 // delete user2.firstName
 
-// // object ki sabhi value ko freez karne ka tarika jisse koie bhi person delete ya value assign na kar sake 
+// object ki sabhi value ko freez karne ka tarika jisse koie bhi person delete ya value assign na kar sake 
 
 // Object.seal(user2) //object seal method ka use karke value ko delete or new value ko add nahi  kar sakte he
-// //  per value ko refrece kar sakte he
+//  per value ko refrece kar sakte he
 
 // user2.lastName = "Shrivastava"
-// //  do not add new value 
+//  do not add new value 
 // user2.age = 23
 
-// // object ke freeze method ka use object ki sabhi value ko freez karne me hota he jisse object ki kisi bhi value ko
-// //  koie bhi person delete ya value assign na kar sake 
+// object ke freeze method ka use object ki sabhi value ko freez karne me hota he jisse object ki kisi bhi value ko
+//  koie bhi person delete ya value assign na kar sake 
 
 // Object.freeze(user2)
