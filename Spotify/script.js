@@ -1,4 +1,4 @@
-// // Initialize the variable
+// Initialize the variable
 // let songIndex = 0;
 // let audioElement = new Audio("songs/1.mp3");
 // let masterPlay = document.getElementById("masterPlay");
@@ -7,7 +7,7 @@
 // let masterSongName = document.getElementById("masterSongName");
 // let songItems = Array.from(document.getElementsByClassName("songItems"));
 
-// // header part scrolling
+// header part scrolling
 // let songs = [
 //   {
 //     songName: "Jindagi-shop-haath-deenanath-ke",
@@ -66,9 +66,9 @@
 //   element.getElementsByClassName("spanOne")[0].innerText = songs[i].songName;
 // });
 
-// // audioElement.play();
+// audioElement.play();
 
-// // Handle play/pause
+// Handle play/pause
 
 // masterPlay.addEventListener("click", () => {
 //   if (audioElement.paused || audioElement.currentTime <= 0) {
@@ -84,7 +84,7 @@
 //   }
 // });
 
-// // Listen to Events
+// Listen to Events
 // audioElement.addEventListener("timeupdate", () => {
 //   progress = parseInt((audioElement.currentTime / audioElement.duration) * 100);
 //   myProgressBar.value = progress;
