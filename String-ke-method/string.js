@@ -89,17 +89,17 @@
 
 // let text="visit Google!"
 //   let ResultReplaceStr=text.replace("Google/","Microsoft") //replace google with microsoft
-//   // console.log(ResultReplaceStr)
+// console.log(ResultReplaceStr)
 
 
 //   let text2="visit Google and Google is a reputed company "
 //   let ResultReplaceStr2=text.replace(/Google/g,"Microsoft") //replace google with microsoft
-//   // console.log(ResultReplaceStr2)
+// console.log(ResultReplaceStr2)
 
-//   // 3.split()
-//   // 3.split()
-//   // 3.split()
-//   // 3.split()==>converting string  to an array
+// 3.split()
+// 3.split()
+// 3.split()
+// 3.split()==>converting string  to an array
 //   let text3="visit Google!"
 //        let resultsplit=text3.split();
 //        console.log(resultsplit)
@@ -151,9 +151,9 @@
 //   console.log(IncludeResult)
 
 
-//   // search()===>
-//   // search()===>
-//   // search()===>searches for string and returns a position of match.
+// search()===>
+// search()===>
+// search()===>searches for string and returns a position of match.
 
 
 //   let text7="please locate where 'locate' occurs!"
