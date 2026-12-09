@@ -9,7 +9,6 @@
 //  while javascript code is executed sequentially , asynchronous tasks, such as timers 
 // ajax requests are scheduled and managed by event loop.
 
-
 // 1. Synchronous vs. Asynchronous JavaScript
 
 // JavaScript is single-threaded, meaning it executes code line-by-line in a single flow.
@@ -85,8 +84,6 @@
 // fn3();
 // fn4();
 
-
-
 // setTimeout();
 // setInterval()
 // callback();
@@ -126,8 +123,6 @@
 // fn2();
 // fn3();
 // fn4();
-
-
 
 // register
 // send email 
@@ -170,8 +165,6 @@
 
 //   console.log("display data is here !!!")
 // }
-
-
 
 // register()
 // sendEmail()
