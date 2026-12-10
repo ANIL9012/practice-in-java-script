@@ -14,9 +14,6 @@
 // JavaScript is single-threaded, meaning it executes code line-by-line in a single flow.
 //  In synchronous code, each line waits for the previous one to finish before executing.
  
-
-
-
 //  Synchronous Example:
 //  console.log("Start");
 
@@ -54,10 +51,6 @@
 // console.log(" hello , i am roll no 3.")
 // console.log(" hello , i am roll no 4.")
 // console.log(" hello , i am roll no 5.")
-
-
-
-
 
 // function fn1(){
 //   console.log(" hello , i am roll no 1.")
@@ -104,7 +97,6 @@
 //   },1000)
 // }
 
-
 // function fn3(){
 //   setTimeout(()=>{
 //     console.log(" hello , i am roll no 3.after 3 sec ")
@@ -129,7 +121,6 @@
 // login 
 // get user data 
 // diplay data
-
 
 // function waitForthreeSeconds(){
 //   let ms=new Date().getTime();
@@ -218,8 +209,6 @@
 
 // }
 
-
-
 // register( )
 // sendEmail()
 // logIn()
@@ -227,11 +216,6 @@
 // displayUserData()
 
 // console.log("other code !!!!")
-
-
-
-
-
 
 // example:2 handle async work !!!!
 
@@ -292,10 +276,6 @@
     
     
 //     console.log("other code !!!!")
-    
-  
-  
-  
   
     // function number(a){
     //   console.log(a)
@@ -342,7 +322,6 @@
 // }
 
 // }, 2000)
-
 
 // async function fetchData() {
 //     console.log("Fetching data...");
