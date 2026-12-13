@@ -1,4 +1,4 @@
-            // History object
+// History object
 
 // function backFunction(){
 //     history.back();
@@ -12,9 +12,7 @@
 //     history.go(3);
 // }
 
-            //   pageYOffset & pageXOffset 
-
-
+//   pageYOffset & pageXOffset 
 
 // window.addEventListener("scroll", function(){
 //     console.clear();
