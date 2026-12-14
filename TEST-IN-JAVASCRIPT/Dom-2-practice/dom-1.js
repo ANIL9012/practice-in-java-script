@@ -39,8 +39,7 @@
 //     console.log("scroll Left : " + targetbox.scrollLeft);
 // });
 
-
-                //  scrollWidth & scrollHeight
+//  scrollWidth & scrollHeight
 
 // var targetbox_three = document.querySelector("#box-three");
 
@@ -60,9 +59,7 @@
 // console.log("offsetwidth : " + offsetwidth);
 // console.log("offsetheight : " + offsetheight);  
 
-
                 //    clientWidth & clientHeight
-
 
 // var targetclient = document.querySelector("#box-5");
 
@@ -71,4 +68,3 @@
 
 // console.log("ClientWidth : " + clientwidth);
 // console.log("ClientHeight : " + clientheight);
-                
