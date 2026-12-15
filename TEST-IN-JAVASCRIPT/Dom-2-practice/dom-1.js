@@ -49,7 +49,7 @@
 // console.log("Scroll Widht : " + scroll_width);
 // console.log("Scroll Height : " + scroll_height);
 
-                //  offsetWidth & offsetHeight
+//  offsetWidth & offsetHeight
 
 // var target_box_four = document.querySelector("#box-four");
 
@@ -59,7 +59,7 @@
 // console.log("offsetwidth : " + offsetwidth);
 // console.log("offsetheight : " + offsetheight);  
 
-                //    clientWidth & clientHeight
+//   clientWidth & clientHeight
 
 // var targetclient = document.querySelector("#box-5");
 
