@@ -20,16 +20,14 @@
 //     console.log("pageXoffset : " + window.pageXOffset);
 // })
 
-
-            //    offsetTop & offsetLeft 
-
+// offsetTop & offsetLeft 
 
 // var box = document.querySelector("#box");
 
 // console.log("Box offset Top : " + box.offsetTop);
 // console.log("Box offset Left : " + box.offsetLeft);
 
-            //   scrollTop & scrollLeft
+//   scrollTop & scrollLeft
 
 // let targetbox = document.querySelector("#box-two");
 
