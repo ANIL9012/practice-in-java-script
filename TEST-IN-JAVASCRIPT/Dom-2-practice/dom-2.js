@@ -24,9 +24,7 @@
 //     console.log("ClientY value : " + y);
 // })
 
-
                 //   pageX & pageY
-
 
 // document.addEventListener("mousemove", function(element){
 //     var x = element.pageX;
@@ -43,9 +41,7 @@
 //     console.log("pageY value : " + y);
 //     console.log("ClientY value : " + y2);
 // })  
-
                 //   screenX & screenY
-
 
 // document.querySelector("#box-2").addEventListener("click", function(elvent){
 //     var x = elvent.screenX;
