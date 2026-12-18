@@ -1,4 +1,4 @@
-        //    ClientX & ClientY
+//    ClientX & ClientY
 
 // document.addEventListener("mousehover", function(element){
 //     var x = element.clientX;
@@ -24,7 +24,7 @@
 //     console.log("ClientY value : " + y);
 // })
 
-                //   pageX & pageY
+//   pageX & pageY
 
 // document.addEventListener("mousemove", function(element){
 //     var x = element.pageX;
@@ -41,7 +41,8 @@
 //     console.log("pageY value : " + y);
 //     console.log("ClientY value : " + y2);
 // })  
-                //   screenX & screenY
+
+//   screenX & screenY
 
 // document.querySelector("#box-2").addEventListener("click", function(elvent){
 //     var x = elvent.screenX;
