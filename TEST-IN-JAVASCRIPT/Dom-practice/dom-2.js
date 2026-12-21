@@ -1,5 +1,3 @@
-
-
 // document.querySelector("#inner").addEventListener("click",function(){
 //     alert("inner div")
 // },true);
@@ -7,7 +5,6 @@
 // document.querySelector("#outer").addEventListener("click",function(){
 //     alert("outer div")
 // },true);
-
 
         //    parentElement & parentNode Method
 
@@ -25,7 +22,6 @@
 
 // var b = document.getElementById("main").parentNode;
 // console.log(b);
-
 
                 //  Children & childNodes Methods 
 
@@ -54,13 +50,10 @@
 // document.getElementById("inner").firstElementChild.style.background = "yellowgreen"
 // document.getElementById("inner").firstElementChild.style.color = "#d4f"
 
-
                         //  2.lastElementChild
-
 
 // document.getElementById("parent-div").lastElementChild.style.background = "yellowgreen"
 // document.getElementById("parent-div").lastElementChild.style.color = "#d0f"
-
 
                     // firstChild & lastChild Method
 
@@ -71,7 +64,6 @@
 
 // var c = document.getElementById("inner").childNodes
 // console.log(c);
-
 
                     //   nextElementSibling & previousElementSibling Method 
 
@@ -90,8 +82,6 @@
 
 // document.getElementById("child-c").previousElementSibling.style.background = "red"
 
-
-
                             //   nextSibling & previousSibling Method
 
                             //   1.nextSibling
@@ -104,14 +94,12 @@
 // var g = document.getElementById("child-c").nextSibling;
 // console.log(g);
 
-
             //    createElement & createTextNode & createComment
                  
             // 1.createElement
 
 // var createElement = document.createElement("p");
 // console.log(createElement);
-
 
             //    2.creatTextNode 
 
