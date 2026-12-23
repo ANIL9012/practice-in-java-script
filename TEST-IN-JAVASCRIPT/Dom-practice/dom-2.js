@@ -8,7 +8,6 @@
 
         //    parentElement & parentNode Method
 
-
 // 1.parentElement
 
 // document.getElementById("inner").parentElement.style.background = "red"
@@ -38,9 +37,7 @@
 // document.getElementById("inner").childNodes[1].style.background = "blue";
 // document.getElementById("inner").childNodes[1].style.color = "red";
 
-
     // firstElementChild & lastElementChild Method
-
 
     // 1. firstElementChild
     
@@ -66,7 +63,6 @@
 // console.log(c);
 
     //   nextElementSibling & previousElementSibling Method 
-
 
         // 1.nextElementSibling
 
