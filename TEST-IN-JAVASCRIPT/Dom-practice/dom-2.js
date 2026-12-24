@@ -6,7 +6,7 @@
 //     alert("outer div")
 // },true);
 
-        //    parentElement & parentNode Method
+//    parentElement & parentNode Method
 
 // 1.parentElement
 
@@ -47,7 +47,7 @@
 // document.getElementById("inner").firstElementChild.style.background = "yellowgreen"
 // document.getElementById("inner").firstElementChild.style.color = "#d4f"
 
-        //  2.lastElementChild
+//  2.lastElementChild
 
 // document.getElementById("parent-div").lastElementChild.style.background = "yellowgreen"
 // document.getElementById("parent-div").lastElementChild.style.color = "#d0f"
@@ -64,40 +64,40 @@
 
     //   nextElementSibling & previousElementSibling Method 
 
-        // 1.nextElementSibling
+// 1.nextElementSibling
 
 // var d = document.getElementById("child-c").nextElementSibling;
 // console.log(d);
 
 // document.getElementById("child-c").nextElementSibling.style.background = "yellowgreen";
 
-    //    2.previousElementSibling
+//    2.previousElementSibling
 
 // var e = document.getElementById("child-c").previousElementSibling;
 // console.log(e);
 
 // document.getElementById("child-c").previousElementSibling.style.background = "red"
 
-            //   nextSibling & previousSibling Method
+//   nextSibling & previousSibling Method
 
-            //   1.nextSibling
+//   1.nextSibling
 
 // var f = document.getElementById("child-c").previousSibling;
 // console.log(f);
 
-            //    2.previousSibling
+//    2.previousSibling
 
 // var g = document.getElementById("child-c").nextSibling;
 // console.log(g);
 
-            //    createElement & createTextNode & createComment
+//    createElement & createTextNode & createComment
  
-            // 1.createElement
+// 1.createElement
 
 // var createElement = document.createElement("p");
 // console.log(createElement);
 
-            //    2.creatTextNode 
+//    2.creatTextNode 
 
 // var createTextNode = document.createTextNode("This is a peragraph");
 // console.log(createTextNode);
