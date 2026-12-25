@@ -37,9 +37,9 @@
 // document.getElementById("inner").childNodes[1].style.background = "blue";
 // document.getElementById("inner").childNodes[1].style.color = "red";
 
-    // firstElementChild & lastElementChild Method
+// firstElementChild & lastElementChild Method
 
-    // 1. firstElementChild
+// 1. firstElementChild
     
 // var b = document.getElementById("inner").firstElementChild.innerHTML
 // console.log(b);
@@ -52,9 +52,9 @@
 // document.getElementById("parent-div").lastElementChild.style.background = "yellowgreen"
 // document.getElementById("parent-div").lastElementChild.style.color = "#d0f"
 
-    // firstChild & lastChild Method
+// firstChild & lastChild Method
 
-    // 1. firstChild
+// 1. firstChild
 
 // var b = document.getElementById("inner").firstChild
 // console.log(b);
@@ -62,7 +62,7 @@
 // var c = document.getElementById("inner").childNodes
 // console.log(c);
 
-    //   nextElementSibling & previousElementSibling Method 
+//   nextElementSibling & previousElementSibling Method 
 
 // 1.nextElementSibling
 
