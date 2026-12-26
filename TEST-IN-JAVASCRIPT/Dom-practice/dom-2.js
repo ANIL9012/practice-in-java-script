@@ -15,7 +15,7 @@
 // var b = document.getElementById("inner").parentElement;
 // console.log(b);
 
-// //   2.parentNode
+//2.parentNode
 
 // document.getElementById("inner").parentNode.style.background = "red"
 
