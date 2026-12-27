@@ -1,4 +1,4 @@
-            //    createElement & createTextNode & createComment
+//    createElement & createTextNode & createComment
                  
             // 1.createElement
 
@@ -33,7 +33,6 @@
 
 // traget.insertBefore(createElement,traget.childNodes[0]) 
 
-
                 //    insertAdjacentElement & insertAdjacentHTML & insertAdjacentText
 
                 // 1.insertAdjacentElement
@@ -63,7 +62,6 @@
 
 // target3.insertAdjacentText("beforeend",text3)
 
-
                 // replaceChild & removeChild
 
                     // 1.replaceChild
@@ -79,14 +77,12 @@
 
 // target4.replaceChild(element4,oldelement)
 
-
                     //  2.removeChild
 
 // var target4 = document.getElementById("list");
 // var oldelement = target4.children[2];
 
 // target4.removeChild(oldelement)
-
 
                     //   cloneNode
 
@@ -107,7 +103,6 @@
 
 // console.log(find);
 
-
                     //  hasAttribute & hasChildNodes
 
                 //    1. hasAttribute
@@ -118,7 +113,6 @@
 // console.log(find1); 
 
                 //   2.hasChildNodes
-
 
 // var target7 = document.getElementById("test");
 // var find1 = target7.hasChildNodes()
@@ -133,8 +127,6 @@
 
 // var equal = target8.isEqualNode(target9)
 // console.log(equal); 
-
-
 
                 //   Form Events
 
@@ -153,11 +145,9 @@
 
 //                 //  onblur formevent 
 
-
 // function blurfunction(element){
 //     element.style.background = ""
 // }
-
 
 //                 //  oninput formevent 
 
@@ -165,7 +155,6 @@
 //     var x = element.value;
 //     document.getElementById("inputtest").innerHTML = x;
 // }
-
 
 //                 //  onchange formevent 
 
