@@ -143,20 +143,20 @@
 // }
 
 
-////  onblur formevent 
+//  onblur formevent 
 
 // function blurfunction(element){
 //     element.style.background = ""
 // }
 
-////  oninput formevent 
+//  oninput formevent 
 
 // function inputfunction(element){
 //     var x = element.value;
 //     document.getElementById("inputtest").innerHTML = x;
 // }
 
-////  onchange formevent 
+//  onchange formevent 
 
 // function changeFunction(element){
 //     var x = element.value;
