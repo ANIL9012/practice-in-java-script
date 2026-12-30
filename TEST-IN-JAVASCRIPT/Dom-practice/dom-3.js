@@ -1,25 +1,23 @@
 //    createElement & createTextNode & createComment
                  
-            // 1.createElement
+// 1.createElement
 
 // var createElement = document.createElement("h2");
 // console.log(createElement);
 
-
-            //    2.creatTextNode 
+//    2.creatTextNode 
 
 // var createTextNode = document.createTextNode("This is a Heading Two");
 // console.log(createTextNode);
 
-                //  3.createComment
+//  3.createComment
 
 // var createComment = document.createComment("just in live comment");
 // console.log(createComment);
 
+//   appendChild & insertBefore 
 
-                //   appendChild & insertBefore 
-
-                    //   1.appendChild 
+//   1.appendChild 
 
 // var text_in_Tag = createElement.appendChild(createTextNode)
 
@@ -27,15 +25,15 @@
 
 // console.log(text_in_Tag);
 
-                //  2.insertBefore
+//  2.insertBefore
 
 // var traget = document.getElementById("test");
 
 // traget.insertBefore(createElement,traget.childNodes[0]) 
 
-                //    insertAdjacentElement & insertAdjacentHTML & insertAdjacentText
+//    insertAdjacentElement & insertAdjacentHTML & insertAdjacentText
 
-                // 1.insertAdjacentElement
+// 1.insertAdjacentElement
 
 // var element1 = document.createElement("h2");
 // var text1 = document.createTextNode("This is a heading two");
@@ -46,7 +44,7 @@
 
 // target1.insertAdjacentElement("beforeend", element1)
 
-                // 2.insertAdjacentHTML
+// 2.insertAdjacentHTML
 
 // var target2 = document.getElementById("test");
 
@@ -54,7 +52,7 @@
 
 // target2.insertAdjacentHTML("afterbegin", element2)
 
-                //  3.insertAdjacentText
+//  3.insertAdjacentText
 
 // var target3 = document.getElementById("test");
 
@@ -62,9 +60,9 @@
 
 // target3.insertAdjacentText("beforeend",text3)
 
-                // replaceChild & removeChild
+// replaceChild & removeChild
 
-                    // 1.replaceChild
+// 1.replaceChild
 
 // var element4 = document.createElement("li");
 
@@ -77,14 +75,14 @@
 
 // target4.replaceChild(element4,oldelement)
 
-                    //  2.removeChild
+//  2.removeChild
 
 // var target4 = document.getElementById("list");
 // var oldelement = target4.children[2];
 
 // target4.removeChild(oldelement)
 
-                    //   cloneNode
+//   cloneNode
 
 // var target5 = document.getElementById("list1").children[0]
 
@@ -94,7 +92,7 @@
 
 // document.getElementById("list2").appendChild(copyElement)
 
-                    //   Contains Method
+//   Contains Method
 
 // var parentElement = document.getElementById("test")
 // var target6 = document.getElementById("abc");
@@ -103,23 +101,23 @@
 
 // console.log(find);
 
-                    //  hasAttribute & hasChildNodes
+//  hasAttribute & hasChildNodes
 
-                //    1. hasAttribute
+//    1. hasAttribute
 
 // var target7 = document.getElementById("test");
 // var find1 = target7.hasAttribute("class")
 
 // console.log(find1); 
 
-                //   2.hasChildNodes
+//   2.hasChildNodes
 
 // var target7 = document.getElementById("test");
 // var find1 = target7.hasChildNodes()
 
 // console.log(find1);
 
-                        //   isEqualNode Method
+//   isEqualNode Method
             
 // var target8 = document.getElementById("list").firstElementChild;
 
@@ -128,7 +126,7 @@
 // var equal = target8.isEqualNode(target9)
 // console.log(equal); 
 
-                //   Form Events
+//   Form Events
 
 // document.getElementById("fname").onfocus = focusfunction;
 
@@ -136,7 +134,7 @@
 //     document.getElementById("fname").style.background = "red"
 // }
 
-                    //   onfocus formevent 
+//   onfocus formevent 
 
 // function focusfunction(element){
 //     element.style.background = "lime"
