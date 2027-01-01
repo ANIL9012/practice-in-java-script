@@ -15,9 +15,7 @@
 //     }
 // }
 
-
                         // setTimeout & clearTimeout
-
 
 // var set = setTimeout(Anim, 5000);
 
