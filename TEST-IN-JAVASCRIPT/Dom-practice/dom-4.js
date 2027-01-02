@@ -1,4 +1,4 @@
-                    // setInterval & clearInterval 
+// setInterval & clearInterval 
 
 // var a = 0;
 
@@ -15,7 +15,7 @@
 //     }
 // }
 
-                        // setTimeout & clearTimeout
+// setTimeout & clearTimeout
 
 // var set = setTimeout(Anim, 5000);
 
